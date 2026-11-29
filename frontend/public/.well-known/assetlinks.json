@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.englishlesson.learn",
+      "sha256_cert_fingerprints": [
+        "8B:C8:36:9D:6C:ED:D6:CD:69:C8:A1:A5:D7:13:41:AC:A5:DE:D5:B2:1A:96:E4:78:66:49:1B:A2:DB:FB:B9:CE"
+      ]
+    }
+  }
+]

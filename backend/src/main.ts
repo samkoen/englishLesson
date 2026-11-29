@@ -17,7 +17,7 @@ async function bootstrap(): Promise<void> {
   // When the frontend has been built next to the API, one process serves both.
   const frontendDir = join(__dirname, '..', '..', 'frontend', 'dist');
   if (existsSync(frontendDir)) {
-    app.useStaticAssets(frontendDir, { index: false });
+    app.useStaticAssets(frontendDir, { index: false, dotfiles: 'allow' });
     app.use((req: Request, res: Response, next: NextFunction) => {
       if (req.method !== 'GET' && req.method !== 'HEAD') return next();
       if (req.path.startsWith('/api') || req.path.includes('.')) return next();
