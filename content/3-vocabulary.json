@@ -1,0 +1,939 @@
+{
+  "id": "vocabulary",
+  "order": 3,
+  "titleHe": "אוצר מילים",
+  "descriptionHe": "מילים לפי נושאים, עם תמונה ותרגום",
+  "unlockAfterStage": 2,
+  "lessons": [
+    {
+      "id": "vocabulary-1",
+      "titleHe": "משפחה",
+      "exercises": [
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "mother",
+            "back": "אמא",
+            "image": "👩",
+            "itemKey": "word:mother"
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "father",
+            "back": "אבא",
+            "image": "👨",
+            "itemKey": "word:father"
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "sister",
+            "back": "אחות",
+            "image": "👧",
+            "itemKey": "word:sister"
+          }
+        },
+        {
+          "type": "match-pairs",
+          "payload": {
+            "instructionHe": "חברו כל מילה לתמונה",
+            "pairs": [
+              {
+                "left": "mother",
+                "right": "👩"
+              },
+              {
+                "left": "father",
+                "right": "👨"
+              },
+              {
+                "left": "sister",
+                "right": "👧"
+              },
+              {
+                "left": "brother",
+                "right": "👦"
+              },
+              {
+                "left": "baby",
+                "right": "👶"
+              },
+              {
+                "left": "grandmother",
+                "right": "👵"
+              }
+            ],
+            "rightKind": "image",
+            "itemKeys": [
+              "word:mother",
+              "word:father",
+              "word:sister",
+              "word:brother",
+              "word:baby",
+              "word:grandmother"
+            ]
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "brother",
+            "back": "אח",
+            "image": "👦",
+            "itemKey": "word:brother"
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "baby",
+            "back": "תינוק",
+            "image": "👶",
+            "itemKey": "word:baby"
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "grandmother",
+            "back": "סבתא",
+            "image": "👵",
+            "itemKey": "word:grandmother"
+          }
+        },
+        {
+          "type": "match-pairs",
+          "payload": {
+            "instructionHe": "חברו כל מילה לתרגום שלה",
+            "pairs": [
+              {
+                "left": "mother",
+                "right": "אמא"
+              },
+              {
+                "left": "father",
+                "right": "אבא"
+              },
+              {
+                "left": "sister",
+                "right": "אחות"
+              },
+              {
+                "left": "brother",
+                "right": "אח"
+              },
+              {
+                "left": "baby",
+                "right": "תינוק"
+              },
+              {
+                "left": "grandmother",
+                "right": "סבתא"
+              }
+            ],
+            "rightKind": "hebrew",
+            "itemKeys": [
+              "word:mother",
+              "word:father",
+              "word:sister",
+              "word:brother",
+              "word:baby",
+              "word:grandmother"
+            ]
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את התרגום",
+            "speak": "father",
+            "options": [
+              "אבא",
+              "אח",
+              "סבתא"
+            ],
+            "answer": "אבא",
+            "itemKey": "word:father"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את התרגום",
+            "speak": "baby",
+            "options": [
+              "תינוק",
+              "אמא",
+              "אחות"
+            ],
+            "answer": "תינוק",
+            "itemKey": "word:baby"
+          }
+        },
+        {
+          "type": "dictation",
+          "payload": {
+            "instructionHe": "הקשיבו וכתבו את המילה",
+            "word": "mother",
+            "itemKey": "word:mother"
+          }
+        },
+        {
+          "type": "dictation",
+          "payload": {
+            "instructionHe": "הקשיבו וכתבו את המילה",
+            "word": "brother",
+            "itemKey": "word:brother"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary-2",
+      "titleHe": "בית הספר",
+      "exercises": [
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "book",
+            "back": "ספר",
+            "image": "📕",
+            "itemKey": "word:book"
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "pen",
+            "back": "עט",
+            "image": "🖊️",
+            "itemKey": "word:pen"
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "teacher",
+            "back": "מורה",
+            "image": "🧑‍🏫",
+            "itemKey": "word:teacher"
+          }
+        },
+        {
+          "type": "match-pairs",
+          "payload": {
+            "instructionHe": "חברו כל מילה לתמונה",
+            "pairs": [
+              {
+                "left": "book",
+                "right": "📕"
+              },
+              {
+                "left": "pen",
+                "right": "🖊️"
+              },
+              {
+                "left": "teacher",
+                "right": "🧑‍🏫"
+              },
+              {
+                "left": "chair",
+                "right": "🪑"
+              },
+              {
+                "left": "bag",
+                "right": "🎒"
+              },
+              {
+                "left": "clock",
+                "right": "🕒"
+              }
+            ],
+            "rightKind": "image",
+            "itemKeys": [
+              "word:book",
+              "word:pen",
+              "word:teacher",
+              "word:chair",
+              "word:bag",
+              "word:clock"
+            ]
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "chair",
+            "back": "כיסא",
+            "image": "🪑",
+            "itemKey": "word:chair"
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "bag",
+            "back": "תיק",
+            "image": "🎒",
+            "itemKey": "word:bag"
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "clock",
+            "back": "שעון",
+            "image": "🕒",
+            "itemKey": "word:clock"
+          }
+        },
+        {
+          "type": "match-pairs",
+          "payload": {
+            "instructionHe": "חברו כל מילה לתרגום שלה",
+            "pairs": [
+              {
+                "left": "book",
+                "right": "ספר"
+              },
+              {
+                "left": "pen",
+                "right": "עט"
+              },
+              {
+                "left": "teacher",
+                "right": "מורה"
+              },
+              {
+                "left": "chair",
+                "right": "כיסא"
+              },
+              {
+                "left": "bag",
+                "right": "תיק"
+              },
+              {
+                "left": "clock",
+                "right": "שעון"
+              }
+            ],
+            "rightKind": "hebrew",
+            "itemKeys": [
+              "word:book",
+              "word:pen",
+              "word:teacher",
+              "word:chair",
+              "word:bag",
+              "word:clock"
+            ]
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את התרגום",
+            "speak": "pen",
+            "options": [
+              "עט",
+              "כיסא",
+              "שעון"
+            ],
+            "answer": "עט",
+            "itemKey": "word:pen"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את התרגום",
+            "speak": "bag",
+            "options": [
+              "תיק",
+              "ספר",
+              "מורה"
+            ],
+            "answer": "תיק",
+            "itemKey": "word:bag"
+          }
+        },
+        {
+          "type": "dictation",
+          "payload": {
+            "instructionHe": "הקשיבו וכתבו את המילה",
+            "word": "book",
+            "itemKey": "word:book"
+          }
+        },
+        {
+          "type": "dictation",
+          "payload": {
+            "instructionHe": "הקשיבו וכתבו את המילה",
+            "word": "chair",
+            "itemKey": "word:chair"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary-3",
+      "titleHe": "אוכל",
+      "exercises": [
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "bread",
+            "back": "לחם",
+            "image": "🍞",
+            "itemKey": "word:bread"
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "milk",
+            "back": "חלב",
+            "image": "🥛",
+            "itemKey": "word:milk"
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "apple",
+            "back": "תפוח",
+            "image": "🍎",
+            "itemKey": "word:apple"
+          }
+        },
+        {
+          "type": "match-pairs",
+          "payload": {
+            "instructionHe": "חברו כל מילה לתמונה",
+            "pairs": [
+              {
+                "left": "bread",
+                "right": "🍞"
+              },
+              {
+                "left": "milk",
+                "right": "🥛"
+              },
+              {
+                "left": "apple",
+                "right": "🍎"
+              },
+              {
+                "left": "egg",
+                "right": "🥚"
+              },
+              {
+                "left": "water",
+                "right": "💧"
+              },
+              {
+                "left": "cheese",
+                "right": "🧀"
+              }
+            ],
+            "rightKind": "image",
+            "itemKeys": [
+              "word:bread",
+              "word:milk",
+              "word:apple",
+              "word:egg",
+              "word:water",
+              "word:cheese"
+            ]
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "egg",
+            "back": "ביצה",
+            "image": "🥚",
+            "itemKey": "word:egg"
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "water",
+            "back": "מים",
+            "image": "💧",
+            "itemKey": "word:water"
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "cheese",
+            "back": "גבינה",
+            "image": "🧀",
+            "itemKey": "word:cheese"
+          }
+        },
+        {
+          "type": "match-pairs",
+          "payload": {
+            "instructionHe": "חברו כל מילה לתרגום שלה",
+            "pairs": [
+              {
+                "left": "bread",
+                "right": "לחם"
+              },
+              {
+                "left": "milk",
+                "right": "חלב"
+              },
+              {
+                "left": "apple",
+                "right": "תפוח"
+              },
+              {
+                "left": "egg",
+                "right": "ביצה"
+              },
+              {
+                "left": "water",
+                "right": "מים"
+              },
+              {
+                "left": "cheese",
+                "right": "גבינה"
+              }
+            ],
+            "rightKind": "hebrew",
+            "itemKeys": [
+              "word:bread",
+              "word:milk",
+              "word:apple",
+              "word:egg",
+              "word:water",
+              "word:cheese"
+            ]
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את התרגום",
+            "speak": "milk",
+            "options": [
+              "חלב",
+              "ביצה",
+              "גבינה"
+            ],
+            "answer": "חלב",
+            "itemKey": "word:milk"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את התרגום",
+            "speak": "water",
+            "options": [
+              "מים",
+              "לחם",
+              "תפוח"
+            ],
+            "answer": "מים",
+            "itemKey": "word:water"
+          }
+        },
+        {
+          "type": "dictation",
+          "payload": {
+            "instructionHe": "הקשיבו וכתבו את המילה",
+            "word": "bread",
+            "itemKey": "word:bread"
+          }
+        },
+        {
+          "type": "dictation",
+          "payload": {
+            "instructionHe": "הקשיבו וכתבו את המילה",
+            "word": "egg",
+            "itemKey": "word:egg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary-4",
+      "titleHe": "צבעים",
+      "exercises": [
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "red",
+            "back": "אדום",
+            "image": "🔴",
+            "itemKey": "word:red"
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "blue",
+            "back": "כחול",
+            "image": "🔵",
+            "itemKey": "word:blue"
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "green",
+            "back": "ירוק",
+            "image": "🟢",
+            "itemKey": "word:green"
+          }
+        },
+        {
+          "type": "match-pairs",
+          "payload": {
+            "instructionHe": "חברו כל מילה לתמונה",
+            "pairs": [
+              {
+                "left": "red",
+                "right": "🔴"
+              },
+              {
+                "left": "blue",
+                "right": "🔵"
+              },
+              {
+                "left": "green",
+                "right": "🟢"
+              },
+              {
+                "left": "yellow",
+                "right": "🟡"
+              },
+              {
+                "left": "black",
+                "right": "⚫"
+              },
+              {
+                "left": "white",
+                "right": "⚪"
+              }
+            ],
+            "rightKind": "image",
+            "itemKeys": [
+              "word:red",
+              "word:blue",
+              "word:green",
+              "word:yellow",
+              "word:black",
+              "word:white"
+            ]
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "yellow",
+            "back": "צהוב",
+            "image": "🟡",
+            "itemKey": "word:yellow"
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "black",
+            "back": "שחור",
+            "image": "⚫",
+            "itemKey": "word:black"
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "white",
+            "back": "לבן",
+            "image": "⚪",
+            "itemKey": "word:white"
+          }
+        },
+        {
+          "type": "match-pairs",
+          "payload": {
+            "instructionHe": "חברו כל מילה לתרגום שלה",
+            "pairs": [
+              {
+                "left": "red",
+                "right": "אדום"
+              },
+              {
+                "left": "blue",
+                "right": "כחול"
+              },
+              {
+                "left": "green",
+                "right": "ירוק"
+              },
+              {
+                "left": "yellow",
+                "right": "צהוב"
+              },
+              {
+                "left": "black",
+                "right": "שחור"
+              },
+              {
+                "left": "white",
+                "right": "לבן"
+              }
+            ],
+            "rightKind": "hebrew",
+            "itemKeys": [
+              "word:red",
+              "word:blue",
+              "word:green",
+              "word:yellow",
+              "word:black",
+              "word:white"
+            ]
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את התרגום",
+            "speak": "blue",
+            "options": [
+              "כחול",
+              "צהוב",
+              "לבן"
+            ],
+            "answer": "כחול",
+            "itemKey": "word:blue"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את התרגום",
+            "speak": "black",
+            "options": [
+              "שחור",
+              "אדום",
+              "ירוק"
+            ],
+            "answer": "שחור",
+            "itemKey": "word:black"
+          }
+        },
+        {
+          "type": "dictation",
+          "payload": {
+            "instructionHe": "הקשיבו וכתבו את המילה",
+            "word": "red",
+            "itemKey": "word:red"
+          }
+        },
+        {
+          "type": "dictation",
+          "payload": {
+            "instructionHe": "הקשיבו וכתבו את המילה",
+            "word": "yellow",
+            "itemKey": "word:yellow"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vocabulary-5",
+      "titleHe": "מספרים",
+      "exercises": [
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "one",
+            "back": "אחת",
+            "image": "1️⃣",
+            "itemKey": "word:one"
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "two",
+            "back": "שתיים",
+            "image": "2️⃣",
+            "itemKey": "word:two"
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "three",
+            "back": "שלוש",
+            "image": "3️⃣",
+            "itemKey": "word:three"
+          }
+        },
+        {
+          "type": "match-pairs",
+          "payload": {
+            "instructionHe": "חברו כל מילה לתמונה",
+            "pairs": [
+              {
+                "left": "one",
+                "right": "1️⃣"
+              },
+              {
+                "left": "two",
+                "right": "2️⃣"
+              },
+              {
+                "left": "three",
+                "right": "3️⃣"
+              },
+              {
+                "left": "four",
+                "right": "4️⃣"
+              },
+              {
+                "left": "five",
+                "right": "5️⃣"
+              },
+              {
+                "left": "ten",
+                "right": "🔟"
+              }
+            ],
+            "rightKind": "image",
+            "itemKeys": [
+              "word:one",
+              "word:two",
+              "word:three",
+              "word:four",
+              "word:five",
+              "word:ten"
+            ]
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "four",
+            "back": "ארבע",
+            "image": "4️⃣",
+            "itemKey": "word:four"
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "five",
+            "back": "חמש",
+            "image": "5️⃣",
+            "itemKey": "word:five"
+          }
+        },
+        {
+          "type": "flashcard",
+          "payload": {
+            "front": "ten",
+            "back": "עשר",
+            "image": "🔟",
+            "itemKey": "word:ten"
+          }
+        },
+        {
+          "type": "match-pairs",
+          "payload": {
+            "instructionHe": "חברו כל מילה לתרגום שלה",
+            "pairs": [
+              {
+                "left": "one",
+                "right": "אחת"
+              },
+              {
+                "left": "two",
+                "right": "שתיים"
+              },
+              {
+                "left": "three",
+                "right": "שלוש"
+              },
+              {
+                "left": "four",
+                "right": "ארבע"
+              },
+              {
+                "left": "five",
+                "right": "חמש"
+              },
+              {
+                "left": "ten",
+                "right": "עשר"
+              }
+            ],
+            "rightKind": "hebrew",
+            "itemKeys": [
+              "word:one",
+              "word:two",
+              "word:three",
+              "word:four",
+              "word:five",
+              "word:ten"
+            ]
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את התרגום",
+            "speak": "two",
+            "options": [
+              "שתיים",
+              "ארבע",
+              "עשר"
+            ],
+            "answer": "שתיים",
+            "itemKey": "word:two"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את התרגום",
+            "speak": "five",
+            "options": [
+              "חמש",
+              "אחת",
+              "שלוש"
+            ],
+            "answer": "חמש",
+            "itemKey": "word:five"
+          }
+        },
+        {
+          "type": "dictation",
+          "payload": {
+            "instructionHe": "הקשיבו וכתבו את המילה",
+            "word": "one",
+            "itemKey": "word:one"
+          }
+        },
+        {
+          "type": "dictation",
+          "payload": {
+            "instructionHe": "הקשיבו וכתבו את המילה",
+            "word": "four",
+            "itemKey": "word:four"
+          }
+        }
+      ]
+    }
+  ]
+}

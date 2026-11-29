@@ -1,0 +1,814 @@
+{
+  "id": "reading",
+  "order": 2,
+  "titleHe": "קריאה",
+  "descriptionHe": "מפענחים מילים קצרות. לא צריך להבין, רק לקרוא",
+  "unlockAfterStage": 1,
+  "lessons": [
+    {
+      "id": "reading-1",
+      "titleHe": "התנועה a",
+      "exercises": [
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "cat",
+            "hintHe": "c-a-t → קֶ-אַ-ט",
+            "itemKey": "word:cat"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את המילה ששמעתם",
+            "speak": "hat",
+            "options": [
+              "hat",
+              "hot",
+              "hit"
+            ],
+            "answer": "hat",
+            "itemKey": "word:hat"
+          }
+        },
+        {
+          "type": "build-word",
+          "payload": {
+            "instructionHe": "הקשיבו וסדרו את האותיות",
+            "word": "map",
+            "extraLetters": [
+              "o"
+            ],
+            "itemKey": "word:map"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "bag",
+            "hintHe": "b-a-g → בֶּ-אַ-ג",
+            "itemKey": "word:bag"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את המילה ששמעתם",
+            "speak": "man",
+            "options": [
+              "man",
+              "men",
+              "can"
+            ],
+            "answer": "man",
+            "itemKey": "word:man"
+          }
+        },
+        {
+          "type": "build-word",
+          "payload": {
+            "instructionHe": "הקשיבו וסדרו את האותיות",
+            "word": "sad",
+            "extraLetters": [
+              "i"
+            ],
+            "itemKey": "word:sad"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את המילה ששמעתם",
+            "speak": "cat",
+            "options": [
+              "cat",
+              "cut",
+              "cot"
+            ],
+            "answer": "cat",
+            "itemKey": "word:cat"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "hat",
+            "hintHe": "h-a-t → הֶ-אַ-ט",
+            "itemKey": "word:hat"
+          }
+        },
+        {
+          "type": "build-word",
+          "payload": {
+            "instructionHe": "הקשיבו וסדרו את האותיות",
+            "word": "man",
+            "extraLetters": [],
+            "itemKey": "word:man"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "sad",
+            "hintHe": "s-a-d → סֶ-אַ-ד",
+            "itemKey": "word:sad"
+          }
+        }
+      ]
+    },
+    {
+      "id": "reading-2",
+      "titleHe": "התנועה i",
+      "exercises": [
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "sit",
+            "hintHe": "s-i-t → סִ-ט",
+            "itemKey": "word:sit"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את המילה ששמעתם",
+            "speak": "pig",
+            "options": [
+              "pig",
+              "big",
+              "peg"
+            ],
+            "answer": "pig",
+            "itemKey": "word:pig"
+          }
+        },
+        {
+          "type": "build-word",
+          "payload": {
+            "instructionHe": "הקשיבו וסדרו את האותיות",
+            "word": "big",
+            "extraLetters": [
+              "a"
+            ],
+            "itemKey": "word:big"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "lip",
+            "hintHe": "l-i-p → לִ-פּ",
+            "itemKey": "word:lip"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את המילה ששמעתם",
+            "speak": "six",
+            "options": [
+              "six",
+              "sax",
+              "fix"
+            ],
+            "answer": "six",
+            "itemKey": "word:six"
+          }
+        },
+        {
+          "type": "build-word",
+          "payload": {
+            "instructionHe": "הקשיבו וסדרו את האותיות",
+            "word": "fin",
+            "extraLetters": [
+              "a"
+            ],
+            "itemKey": "word:fin"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את המילה ששמעתם",
+            "speak": "sit",
+            "options": [
+              "sit",
+              "sat",
+              "set"
+            ],
+            "answer": "sit",
+            "itemKey": "word:sit"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "pig",
+            "hintHe": "p-i-g → פִּ-ג",
+            "itemKey": "word:pig"
+          }
+        },
+        {
+          "type": "build-word",
+          "payload": {
+            "instructionHe": "הקשיבו וסדרו את האותיות",
+            "word": "six",
+            "extraLetters": [],
+            "itemKey": "word:six"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "fin",
+            "hintHe": "f-i-n → פִ-ן",
+            "itemKey": "word:fin"
+          }
+        }
+      ]
+    },
+    {
+      "id": "reading-3",
+      "titleHe": "התנועות o, u, e",
+      "exercises": [
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "dog",
+            "hintHe": "d-o-g → דוֹ-ג",
+            "itemKey": "word:dog"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את המילה ששמעתם",
+            "speak": "hot",
+            "options": [
+              "hot",
+              "hat",
+              "hut"
+            ],
+            "answer": "hot",
+            "itemKey": "word:hot"
+          }
+        },
+        {
+          "type": "build-word",
+          "payload": {
+            "instructionHe": "הקשיבו וסדרו את האותיות",
+            "word": "sun",
+            "extraLetters": [
+              "o"
+            ],
+            "itemKey": "word:sun"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "cup",
+            "hintHe": "c-u-p → קַ-פּ",
+            "itemKey": "word:cup"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את המילה ששמעתם",
+            "speak": "bed",
+            "options": [
+              "bed",
+              "bad",
+              "bid"
+            ],
+            "answer": "bed",
+            "itemKey": "word:bed"
+          }
+        },
+        {
+          "type": "build-word",
+          "payload": {
+            "instructionHe": "הקשיבו וסדרו את האותיות",
+            "word": "red",
+            "extraLetters": [
+              "a"
+            ],
+            "itemKey": "word:red"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את המילה ששמעתם",
+            "speak": "dog",
+            "options": [
+              "dog",
+              "dig",
+              "dug"
+            ],
+            "answer": "dog",
+            "itemKey": "word:dog"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "hot",
+            "hintHe": "h-o-t → הוֹ-ט",
+            "itemKey": "word:hot"
+          }
+        },
+        {
+          "type": "build-word",
+          "payload": {
+            "instructionHe": "הקשיבו וסדרו את האותיות",
+            "word": "bed",
+            "extraLetters": [],
+            "itemKey": "word:bed"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "red",
+            "hintHe": "r-e-d → רֶ-ד",
+            "itemKey": "word:red"
+          }
+        }
+      ]
+    },
+    {
+      "id": "reading-4",
+      "titleHe": "הצירופים sh ו-ch",
+      "exercises": [
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "ship",
+            "hintHe": "sh = שׁ",
+            "itemKey": "word:ship"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את המילה ששמעתם",
+            "speak": "fish",
+            "options": [
+              "fish",
+              "fist",
+              "dish"
+            ],
+            "answer": "fish",
+            "itemKey": "word:fish"
+          }
+        },
+        {
+          "type": "build-word",
+          "payload": {
+            "instructionHe": "הקשיבו וסדרו את האותיות",
+            "word": "shop",
+            "extraLetters": [
+              "c"
+            ],
+            "itemKey": "word:shop"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "chip",
+            "hintHe": "ch = צ׳",
+            "itemKey": "word:chip"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את המילה ששמעתם",
+            "speak": "chin",
+            "options": [
+              "chin",
+              "shin",
+              "thin"
+            ],
+            "answer": "chin",
+            "itemKey": "word:chin"
+          }
+        },
+        {
+          "type": "build-word",
+          "payload": {
+            "instructionHe": "הקשיבו וסדרו את האותיות",
+            "word": "lunch",
+            "extraLetters": [
+              "s"
+            ],
+            "itemKey": "word:lunch"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את המילה ששמעתם",
+            "speak": "ship",
+            "options": [
+              "ship",
+              "chip",
+              "sip"
+            ],
+            "answer": "ship",
+            "itemKey": "word:ship"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "fish",
+            "hintHe": "sh בסוף = שׁ",
+            "itemKey": "word:fish"
+          }
+        },
+        {
+          "type": "build-word",
+          "payload": {
+            "instructionHe": "הקשיבו וסדרו את האותיות",
+            "word": "chin",
+            "extraLetters": [],
+            "itemKey": "word:chin"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "lunch",
+            "hintHe": "ch בסוף = צ׳",
+            "itemKey": "word:lunch"
+          }
+        }
+      ]
+    },
+    {
+      "id": "reading-5",
+      "titleHe": "הצירוף th",
+      "exercises": [
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "thin",
+            "hintHe": "th: קצה הלשון בין השיניים, ונושפים. אין צליל כזה בעברית",
+            "itemKey": "word:thin"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את המילה ששמעתם",
+            "speak": "bath",
+            "options": [
+              "bath",
+              "bat",
+              "bass"
+            ],
+            "answer": "bath",
+            "itemKey": "word:bath"
+          }
+        },
+        {
+          "type": "build-word",
+          "payload": {
+            "instructionHe": "הקשיבו וסדרו את האותיות",
+            "word": "this",
+            "extraLetters": [
+              "d"
+            ],
+            "itemKey": "word:this"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "that",
+            "hintHe": "th: קצה הלשון בין השיניים, ונושפים. אין צליל כזה בעברית",
+            "itemKey": "word:that"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את המילה ששמעתם",
+            "speak": "math",
+            "options": [
+              "math",
+              "mat",
+              "mass"
+            ],
+            "answer": "math",
+            "itemKey": "word:math"
+          }
+        },
+        {
+          "type": "build-word",
+          "payload": {
+            "instructionHe": "הקשיבו וסדרו את האותיות",
+            "word": "with",
+            "extraLetters": [
+              "s"
+            ],
+            "itemKey": "word:with"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את המילה ששמעתם",
+            "speak": "thin",
+            "options": [
+              "thin",
+              "tin",
+              "sin"
+            ],
+            "answer": "thin",
+            "itemKey": "word:thin"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "bath",
+            "hintHe": "th: קצה הלשון בין השיניים, ונושפים. אין צליל כזה בעברית",
+            "itemKey": "word:bath"
+          }
+        },
+        {
+          "type": "build-word",
+          "payload": {
+            "instructionHe": "הקשיבו וסדרו את האותיות",
+            "word": "math",
+            "extraLetters": [],
+            "itemKey": "word:math"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "with",
+            "hintHe": "th: קצה הלשון בין השיניים, ונושפים. אין צליל כזה בעברית",
+            "itemKey": "word:with"
+          }
+        }
+      ]
+    },
+    {
+      "id": "reading-6",
+      "titleHe": "הצלילים w ו-r",
+      "exercises": [
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "wet",
+            "hintHe": "w: מעגלים את השפתיים כמו \"וּ\" ופותחים. לא כמו ו׳ בעברית",
+            "itemKey": "word:wet"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את המילה ששמעתם",
+            "speak": "win",
+            "options": [
+              "win",
+              "vin",
+              "when"
+            ],
+            "answer": "win",
+            "itemKey": "word:win"
+          }
+        },
+        {
+          "type": "build-word",
+          "payload": {
+            "instructionHe": "הקשיבו וסדרו את האותיות",
+            "word": "web",
+            "extraLetters": [
+              "v"
+            ],
+            "itemKey": "word:web"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "run",
+            "hintHe": "r: הלשון לא נוגעת בחך ולא מגרגרים כמו ר׳ בעברית",
+            "itemKey": "word:run"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את המילה ששמעתם",
+            "speak": "rat",
+            "options": [
+              "rat",
+              "cat",
+              "rot"
+            ],
+            "answer": "rat",
+            "itemKey": "word:rat"
+          }
+        },
+        {
+          "type": "build-word",
+          "payload": {
+            "instructionHe": "הקשיבו וסדרו את האותיות",
+            "word": "rock",
+            "extraLetters": [
+              "l"
+            ],
+            "itemKey": "word:rock"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את המילה ששמעתם",
+            "speak": "wet",
+            "options": [
+              "wet",
+              "vet",
+              "red"
+            ],
+            "answer": "wet",
+            "itemKey": "word:wet"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "win",
+            "hintHe": "w: מעגלים את השפתיים כמו \"וּ\" ופותחים. לא כמו ו׳ בעברית",
+            "itemKey": "word:win"
+          }
+        },
+        {
+          "type": "build-word",
+          "payload": {
+            "instructionHe": "הקשיבו וסדרו את האותיות",
+            "word": "rat",
+            "extraLetters": [],
+            "itemKey": "word:rat"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "rock",
+            "hintHe": "r: הלשון לא נוגעת בחך ולא מגרגרים כמו ר׳ בעברית",
+            "itemKey": "word:rock"
+          }
+        }
+      ]
+    },
+    {
+      "id": "reading-7",
+      "titleHe": "ה-e בסוף המילה",
+      "exercises": [
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "cake",
+            "hintHe": "ה-e בסוף שקטה, אבל היא גורמת לתנועה לומר את שמה",
+            "itemKey": "word:cake"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את המילה ששמעתם",
+            "speak": "name",
+            "options": [
+              "name",
+              "nam",
+              "same"
+            ],
+            "answer": "name",
+            "itemKey": "word:name"
+          }
+        },
+        {
+          "type": "build-word",
+          "payload": {
+            "instructionHe": "הקשיבו וסדרו את האותיות",
+            "word": "bike",
+            "extraLetters": [
+              "c"
+            ],
+            "itemKey": "word:bike"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "home",
+            "hintHe": "ה-e בסוף שקטה, אבל היא גורמת לתנועה לומר את שמה",
+            "itemKey": "word:home"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את המילה ששמעתם",
+            "speak": "cute",
+            "options": [
+              "cute",
+              "cut",
+              "mute"
+            ],
+            "answer": "cute",
+            "itemKey": "word:cute"
+          }
+        },
+        {
+          "type": "build-word",
+          "payload": {
+            "instructionHe": "הקשיבו וסדרו את האותיות",
+            "word": "kite",
+            "extraLetters": [
+              "c"
+            ],
+            "itemKey": "word:kite"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את המילה ששמעתם",
+            "speak": "cake",
+            "options": [
+              "cake",
+              "cak",
+              "make"
+            ],
+            "answer": "cake",
+            "itemKey": "word:cake"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "name",
+            "hintHe": "ה-e בסוף שקטה, אבל היא גורמת לתנועה לומר את שמה",
+            "itemKey": "word:name"
+          }
+        },
+        {
+          "type": "build-word",
+          "payload": {
+            "instructionHe": "הקשיבו וסדרו את האותיות",
+            "word": "cute",
+            "extraLetters": [],
+            "itemKey": "word:cute"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המילה בקול",
+            "text": "kite",
+            "hintHe": "ה-e בסוף שקטה, אבל היא גורמת לתנועה לומר את שמה",
+            "itemKey": "word:kite"
+          }
+        }
+      ]
+    }
+  ]
+}

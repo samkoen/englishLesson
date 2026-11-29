@@ -1,0 +1,1266 @@
+{
+  "id": "letters",
+  "order": 1,
+  "titleHe": "אותיות",
+  "descriptionHe": "26 האותיות: גדולות וקטנות, השם והצליל של כל אות",
+  "unlockAfterStage": null,
+  "lessons": [
+    {
+      "id": "letters-1",
+      "titleHe": "A עד E · קוראים משמאל לימין",
+      "exercises": [
+        {
+          "type": "match-pairs",
+          "payload": {
+            "instructionHe": "באנגלית קוראים וכותבים משמאל לימין →. לכל אות יש צורה גדולה וצורה קטנה. חברו אותן",
+            "pairs": [
+              {
+                "left": "A",
+                "right": "a"
+              },
+              {
+                "left": "B",
+                "right": "b"
+              },
+              {
+                "left": "C",
+                "right": "c"
+              },
+              {
+                "left": "D",
+                "right": "d"
+              },
+              {
+                "left": "E",
+                "right": "e"
+              }
+            ],
+            "rightKind": "text",
+            "itemKeys": [
+              "letter:a",
+              "letter:b",
+              "letter:c",
+              "letter:d",
+              "letter:e"
+            ]
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "A.",
+            "options": [
+              "A",
+              "E",
+              "B",
+              "C"
+            ],
+            "answer": "A",
+            "itemKey": "letter:a"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "B.",
+            "options": [
+              "B",
+              "D",
+              "E",
+              "A"
+            ],
+            "answer": "B",
+            "itemKey": "letter:b"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "C.",
+            "options": [
+              "C",
+              "B",
+              "D",
+              "E"
+            ],
+            "answer": "C",
+            "itemKey": "letter:c"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "D.",
+            "options": [
+              "D",
+              "A",
+              "B",
+              "C"
+            ],
+            "answer": "D",
+            "itemKey": "letter:d"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "E.",
+            "options": [
+              "E",
+              "D",
+              "A",
+              "B"
+            ],
+            "answer": "E",
+            "itemKey": "letter:e"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "באיזו אות מתחילה המילה?",
+            "speak": "apple",
+            "options": [
+              "a",
+              "e",
+              "b",
+              "c"
+            ],
+            "answer": "a",
+            "itemKey": "letter:a"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "באיזו אות מתחילה המילה?",
+            "speak": "egg",
+            "options": [
+              "e",
+              "d",
+              "a",
+              "b"
+            ],
+            "answer": "e",
+            "itemKey": "letter:e"
+          }
+        },
+        {
+          "type": "match-pairs",
+          "payload": {
+            "instructionHe": "חברו כל אות לתמונה של מילה שמתחילה בה",
+            "pairs": [
+              {
+                "left": "A",
+                "right": "🍎"
+              },
+              {
+                "left": "B",
+                "right": "⚽"
+              },
+              {
+                "left": "C",
+                "right": "🐱"
+              },
+              {
+                "left": "D",
+                "right": "🐶"
+              }
+            ],
+            "rightKind": "image",
+            "itemKeys": [
+              "letter:a",
+              "letter:b",
+              "letter:c",
+              "letter:d"
+            ]
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "אמרו בקול את שם האות",
+            "text": "A a",
+            "accept": [
+              "a",
+              "hey",
+              "eh",
+              "ay"
+            ],
+            "hintHe": "אומרים: אֵיי",
+            "itemKey": "letter:a"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "אמרו בקול את שם האות",
+            "text": "C c",
+            "accept": [
+              "c",
+              "see",
+              "sea",
+              "si"
+            ],
+            "hintHe": "אומרים: סִי",
+            "itemKey": "letter:c"
+          }
+        }
+      ]
+    },
+    {
+      "id": "letters-2",
+      "titleHe": "F עד J",
+      "exercises": [
+        {
+          "type": "match-pairs",
+          "payload": {
+            "instructionHe": "חברו כל אות גדולה לאות הקטנה שלה",
+            "pairs": [
+              {
+                "left": "F",
+                "right": "f"
+              },
+              {
+                "left": "G",
+                "right": "g"
+              },
+              {
+                "left": "H",
+                "right": "h"
+              },
+              {
+                "left": "I",
+                "right": "i"
+              },
+              {
+                "left": "J",
+                "right": "j"
+              }
+            ],
+            "rightKind": "text",
+            "itemKeys": [
+              "letter:f",
+              "letter:g",
+              "letter:h",
+              "letter:i",
+              "letter:j"
+            ]
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "F.",
+            "options": [
+              "F",
+              "I",
+              "J",
+              "G"
+            ],
+            "answer": "F",
+            "itemKey": "letter:f"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "G.",
+            "options": [
+              "G",
+              "H",
+              "I",
+              "J"
+            ],
+            "answer": "G",
+            "itemKey": "letter:g"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "H.",
+            "options": [
+              "H",
+              "F",
+              "G",
+              "I"
+            ],
+            "answer": "H",
+            "itemKey": "letter:h"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "I.",
+            "options": [
+              "I",
+              "J",
+              "F",
+              "G"
+            ],
+            "answer": "I",
+            "itemKey": "letter:i"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "J.",
+            "options": [
+              "J",
+              "H",
+              "I",
+              "F"
+            ],
+            "answer": "J",
+            "itemKey": "letter:j"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "באיזו אות מתחילה המילה?",
+            "speak": "fish",
+            "options": [
+              "f",
+              "i",
+              "j",
+              "g"
+            ],
+            "answer": "f",
+            "itemKey": "letter:f"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "באיזו אות מתחילה המילה?",
+            "speak": "juice",
+            "options": [
+              "j",
+              "h",
+              "i",
+              "f"
+            ],
+            "answer": "j",
+            "itemKey": "letter:j"
+          }
+        },
+        {
+          "type": "match-pairs",
+          "payload": {
+            "instructionHe": "חברו כל אות לתמונה של מילה שמתחילה בה",
+            "pairs": [
+              {
+                "left": "F",
+                "right": "🐟"
+              },
+              {
+                "left": "G",
+                "right": "🐐"
+              },
+              {
+                "left": "H",
+                "right": "🎩"
+              },
+              {
+                "left": "I",
+                "right": "🐛"
+              }
+            ],
+            "rightKind": "image",
+            "itemKeys": [
+              "letter:f",
+              "letter:g",
+              "letter:h",
+              "letter:i"
+            ]
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "אמרו בקול את שם האות",
+            "text": "F f",
+            "accept": [
+              "f",
+              "eff",
+              "if"
+            ],
+            "hintHe": "אומרים: אֶף",
+            "itemKey": "letter:f"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "אמרו בקול את שם האות",
+            "text": "H h",
+            "accept": [
+              "h",
+              "age",
+              "aitch",
+              "each"
+            ],
+            "hintHe": "אומרים: אֵייץ'",
+            "itemKey": "letter:h"
+          }
+        }
+      ]
+    },
+    {
+      "id": "letters-3",
+      "titleHe": "K עד O",
+      "exercises": [
+        {
+          "type": "match-pairs",
+          "payload": {
+            "instructionHe": "חברו כל אות גדולה לאות הקטנה שלה",
+            "pairs": [
+              {
+                "left": "K",
+                "right": "k"
+              },
+              {
+                "left": "L",
+                "right": "l"
+              },
+              {
+                "left": "M",
+                "right": "m"
+              },
+              {
+                "left": "N",
+                "right": "n"
+              },
+              {
+                "left": "O",
+                "right": "o"
+              }
+            ],
+            "rightKind": "text",
+            "itemKeys": [
+              "letter:k",
+              "letter:l",
+              "letter:m",
+              "letter:n",
+              "letter:o"
+            ]
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "K.",
+            "options": [
+              "K",
+              "M",
+              "N",
+              "O"
+            ],
+            "answer": "K",
+            "itemKey": "letter:k"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "L.",
+            "options": [
+              "L",
+              "K",
+              "M",
+              "N"
+            ],
+            "answer": "L",
+            "itemKey": "letter:l"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "M.",
+            "options": [
+              "M",
+              "O",
+              "K",
+              "L"
+            ],
+            "answer": "M",
+            "itemKey": "letter:m"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "N.",
+            "options": [
+              "N",
+              "M",
+              "O",
+              "K"
+            ],
+            "answer": "N",
+            "itemKey": "letter:n"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "O.",
+            "options": [
+              "O",
+              "L",
+              "M",
+              "N"
+            ],
+            "answer": "O",
+            "itemKey": "letter:o"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "באיזו אות מתחילה המילה?",
+            "speak": "king",
+            "options": [
+              "k",
+              "m",
+              "n",
+              "o"
+            ],
+            "answer": "k",
+            "itemKey": "letter:k"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "באיזו אות מתחילה המילה?",
+            "speak": "octopus",
+            "options": [
+              "o",
+              "l",
+              "m",
+              "n"
+            ],
+            "answer": "o",
+            "itemKey": "letter:o"
+          }
+        },
+        {
+          "type": "match-pairs",
+          "payload": {
+            "instructionHe": "חברו כל אות לתמונה של מילה שמתחילה בה",
+            "pairs": [
+              {
+                "left": "K",
+                "right": "👑"
+              },
+              {
+                "left": "L",
+                "right": "🦁"
+              },
+              {
+                "left": "M",
+                "right": "🌙"
+              },
+              {
+                "left": "N",
+                "right": "👃"
+              }
+            ],
+            "rightKind": "image",
+            "itemKeys": [
+              "letter:k",
+              "letter:l",
+              "letter:m",
+              "letter:n"
+            ]
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "אמרו בקול את שם האות",
+            "text": "K k",
+            "accept": [
+              "k",
+              "kay",
+              "okay",
+              "ok"
+            ],
+            "hintHe": "אומרים: קֵיי",
+            "itemKey": "letter:k"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "אמרו בקול את שם האות",
+            "text": "M m",
+            "accept": [
+              "m",
+              "em",
+              "him"
+            ],
+            "hintHe": "אומרים: אֶם",
+            "itemKey": "letter:m"
+          }
+        }
+      ]
+    },
+    {
+      "id": "letters-4",
+      "titleHe": "P עד T",
+      "exercises": [
+        {
+          "type": "match-pairs",
+          "payload": {
+            "instructionHe": "חברו כל אות גדולה לאות הקטנה שלה",
+            "pairs": [
+              {
+                "left": "P",
+                "right": "p"
+              },
+              {
+                "left": "Q",
+                "right": "q"
+              },
+              {
+                "left": "R",
+                "right": "r"
+              },
+              {
+                "left": "S",
+                "right": "s"
+              },
+              {
+                "left": "T",
+                "right": "t"
+              }
+            ],
+            "rightKind": "text",
+            "itemKeys": [
+              "letter:p",
+              "letter:q",
+              "letter:r",
+              "letter:s",
+              "letter:t"
+            ]
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "P.",
+            "options": [
+              "P",
+              "Q",
+              "R",
+              "S"
+            ],
+            "answer": "P",
+            "itemKey": "letter:p"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "Q.",
+            "options": [
+              "Q",
+              "T",
+              "P",
+              "R"
+            ],
+            "answer": "Q",
+            "itemKey": "letter:q"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "R.",
+            "options": [
+              "R",
+              "S",
+              "T",
+              "P"
+            ],
+            "answer": "R",
+            "itemKey": "letter:r"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "S.",
+            "options": [
+              "S",
+              "Q",
+              "R",
+              "T"
+            ],
+            "answer": "S",
+            "itemKey": "letter:s"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "T.",
+            "options": [
+              "T",
+              "P",
+              "Q",
+              "R"
+            ],
+            "answer": "T",
+            "itemKey": "letter:t"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "באיזו אות מתחילה המילה?",
+            "speak": "pizza",
+            "options": [
+              "p",
+              "q",
+              "r",
+              "s"
+            ],
+            "answer": "p",
+            "itemKey": "letter:p"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "באיזו אות מתחילה המילה?",
+            "speak": "tiger",
+            "options": [
+              "t",
+              "p",
+              "q",
+              "r"
+            ],
+            "answer": "t",
+            "itemKey": "letter:t"
+          }
+        },
+        {
+          "type": "match-pairs",
+          "payload": {
+            "instructionHe": "חברו כל אות לתמונה של מילה שמתחילה בה",
+            "pairs": [
+              {
+                "left": "P",
+                "right": "🍕"
+              },
+              {
+                "left": "Q",
+                "right": "👸"
+              },
+              {
+                "left": "R",
+                "right": "🤖"
+              },
+              {
+                "left": "S",
+                "right": "☀️"
+              }
+            ],
+            "rightKind": "image",
+            "itemKeys": [
+              "letter:p",
+              "letter:q",
+              "letter:r",
+              "letter:s"
+            ]
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "אמרו בקול את שם האות",
+            "text": "P p",
+            "accept": [
+              "p",
+              "pee",
+              "pea"
+            ],
+            "hintHe": "אומרים: פִּי",
+            "itemKey": "letter:p"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "אמרו בקול את שם האות",
+            "text": "R r",
+            "accept": [
+              "r",
+              "are",
+              "our",
+              "or"
+            ],
+            "hintHe": "אומרים: אַר",
+            "itemKey": "letter:r"
+          }
+        }
+      ]
+    },
+    {
+      "id": "letters-5",
+      "titleHe": "U עד Z",
+      "exercises": [
+        {
+          "type": "match-pairs",
+          "payload": {
+            "instructionHe": "חברו כל אות גדולה לאות הקטנה שלה",
+            "pairs": [
+              {
+                "left": "U",
+                "right": "u"
+              },
+              {
+                "left": "V",
+                "right": "v"
+              },
+              {
+                "left": "W",
+                "right": "w"
+              },
+              {
+                "left": "X",
+                "right": "x"
+              },
+              {
+                "left": "Y",
+                "right": "y"
+              },
+              {
+                "left": "Z",
+                "right": "z"
+              }
+            ],
+            "rightKind": "text",
+            "itemKeys": [
+              "letter:u",
+              "letter:v",
+              "letter:w",
+              "letter:x",
+              "letter:y",
+              "letter:z"
+            ]
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "U.",
+            "options": [
+              "U",
+              "V",
+              "W",
+              "X"
+            ],
+            "answer": "U",
+            "itemKey": "letter:u"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "V.",
+            "options": [
+              "V",
+              "X",
+              "Y",
+              "Z"
+            ],
+            "answer": "V",
+            "itemKey": "letter:v"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "W.",
+            "options": [
+              "W",
+              "Z",
+              "U",
+              "V"
+            ],
+            "answer": "W",
+            "itemKey": "letter:w"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "X.",
+            "options": [
+              "X",
+              "V",
+              "W",
+              "Y"
+            ],
+            "answer": "X",
+            "itemKey": "letter:x"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "Y.",
+            "options": [
+              "Y",
+              "X",
+              "Z",
+              "U"
+            ],
+            "answer": "Y",
+            "itemKey": "letter:y"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "Z.",
+            "options": [
+              "Z",
+              "U",
+              "V",
+              "W"
+            ],
+            "answer": "Z",
+            "itemKey": "letter:z"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "באיזו אות מתחילה המילה?",
+            "speak": "umbrella",
+            "options": [
+              "u",
+              "z",
+              "v",
+              "w"
+            ],
+            "answer": "u",
+            "itemKey": "letter:u"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "באיזו אות מתחילה המילה?",
+            "speak": "zebra",
+            "options": [
+              "z",
+              "y",
+              "u",
+              "v"
+            ],
+            "answer": "z",
+            "itemKey": "letter:z"
+          }
+        },
+        {
+          "type": "match-pairs",
+          "payload": {
+            "instructionHe": "חברו כל אות לתמונה של מילה שמתחילה בה",
+            "pairs": [
+              {
+                "left": "U",
+                "right": "☂️"
+              },
+              {
+                "left": "V",
+                "right": "🎻"
+              },
+              {
+                "left": "W",
+                "right": "💧"
+              },
+              {
+                "left": "Y",
+                "right": "💛"
+              }
+            ],
+            "rightKind": "image",
+            "itemKeys": [
+              "letter:u",
+              "letter:v",
+              "letter:w",
+              "letter:y"
+            ]
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "אמרו בקול את שם האות",
+            "text": "U u",
+            "accept": [
+              "u",
+              "you",
+              "yu"
+            ],
+            "hintHe": "אומרים: יוּ",
+            "itemKey": "letter:u"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "אמרו בקול את שם האות",
+            "text": "W w",
+            "accept": [
+              "w",
+              "double u",
+              "double you"
+            ],
+            "hintHe": "אומרים: דַאבֶּל-יוּ",
+            "itemKey": "letter:w"
+          }
+        }
+      ]
+    },
+    {
+      "id": "letters-6",
+      "titleHe": "אותיות שמתבלבלים בהן",
+      "exercises": [
+        {
+          "type": "match-pairs",
+          "payload": {
+            "instructionHe": "b d p q נראות דומות. חברו כל אות קטנה לגדולה שלה",
+            "pairs": [
+              {
+                "left": "B",
+                "right": "b"
+              },
+              {
+                "left": "D",
+                "right": "d"
+              },
+              {
+                "left": "P",
+                "right": "p"
+              },
+              {
+                "left": "Q",
+                "right": "q"
+              }
+            ],
+            "rightKind": "text",
+            "itemKeys": [
+              "letter:b",
+              "letter:d",
+              "letter:p",
+              "letter:q"
+            ]
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "B.",
+            "options": [
+              "b",
+              "d",
+              "p",
+              "q"
+            ],
+            "answer": "b",
+            "itemKey": "letter:b"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "D.",
+            "options": [
+              "b",
+              "d",
+              "p",
+              "q"
+            ],
+            "answer": "d",
+            "itemKey": "letter:d"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "P.",
+            "options": [
+              "b",
+              "d",
+              "p",
+              "q"
+            ],
+            "answer": "p",
+            "itemKey": "letter:p"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות ששמעתם",
+            "speak": "Q.",
+            "options": [
+              "b",
+              "d",
+              "p",
+              "q"
+            ],
+            "answer": "q",
+            "itemKey": "letter:q"
+          }
+        },
+        {
+          "type": "match-pairs",
+          "payload": {
+            "instructionHe": "m ו-w, n ו-u: הפוכות זו לזו. חברו",
+            "pairs": [
+              {
+                "left": "M",
+                "right": "m"
+              },
+              {
+                "left": "W",
+                "right": "w"
+              },
+              {
+                "left": "N",
+                "right": "n"
+              },
+              {
+                "left": "U",
+                "right": "u"
+              }
+            ],
+            "rightKind": "text",
+            "itemKeys": [
+              "letter:m",
+              "letter:w",
+              "letter:n",
+              "letter:u"
+            ]
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות הקטנה",
+            "speak": "M.",
+            "options": [
+              "m",
+              "w",
+              "n",
+              "u"
+            ],
+            "answer": "m",
+            "itemKey": "letter:m"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות הקטנה",
+            "speak": "W.",
+            "options": [
+              "m",
+              "w",
+              "n",
+              "u"
+            ],
+            "answer": "w",
+            "itemKey": "letter:w"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות הקטנה",
+            "speak": "N.",
+            "options": [
+              "m",
+              "w",
+              "n",
+              "u"
+            ],
+            "answer": "n",
+            "itemKey": "letter:n"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו ובחרו את האות הקטנה",
+            "speak": "U.",
+            "options": [
+              "m",
+              "w",
+              "n",
+              "u"
+            ],
+            "answer": "u",
+            "itemKey": "letter:u"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "אמרו בקול את שם האות",
+            "text": "W w",
+            "accept": [
+              "w",
+              "double u",
+              "double you"
+            ],
+            "hintHe": "אומרים: דַאבֶּל-יוּ",
+            "itemKey": "letter:w"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String           @id @default(cuid())
+  username     String           @unique
+  passwordHash String
+  displayName  String
+  createdAt    DateTime         @default(now())
+  attempts     Attempt[]
+  progress     LessonProgress[]
+  mastery      ItemMastery[]
+}
+
+model Stage {
+  id               String   @id
+  order            Int      @unique
+  titleHe          String
+  descriptionHe    String   @default("")
+  /// Order of the stage that must be finished first. Null = available from the start.
+  unlockAfterStage Int?
+  lessons          Lesson[]
+}
+
+model Lesson {
+  id        String           @id
+  stageId   String
+  order     Int
+  titleHe   String
+  stage     Stage            @relation(fields: [stageId], references: [id], onDelete: Cascade)
+  exercises Exercise[]
+  progress  LessonProgress[]
+
+  @@unique([stageId, order])
+}
+
+model Exercise {
+  id       String    @id
+  lessonId String
+  order    Int
+  type     String
+  payload  Json
+  /// Letter or word trained by this exercise, used by spaced repetition (e.g. "letter:b", "word:cat").
+  itemKey  String?
+  lesson   Lesson    @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+  attempts Attempt[]
+
+  @@index([itemKey])
+}
+
+model Attempt {
+  id         String   @id @default(cuid())
+  userId     String
+  exerciseId String
+  answer     Json
+  score      Int
+  createdAt  DateTime @default(now())
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  exercise   Exercise @relation(fields: [exerciseId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+}
+
+model LessonProgress {
+  userId      String
+  lessonId    String
+  bestScore   Int
+  stars       Int
+  completedAt DateTime
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  lesson      Lesson   @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+
+  @@id([userId, lessonId])
+}
+
+model ItemMastery {
+  userId       String
+  itemKey      String
+  level        Int      @default(0)
+  nextReviewAt DateTime
+  updatedAt    DateTime @updatedAt
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([userId, itemKey])
+  @@index([userId, nextReviewAt])
+}

@@ -1,0 +1,743 @@
+{
+  "id": "grammar",
+  "order": 5,
+  "titleHe": "דקדוק",
+  "descriptionHe": "to be, כינויי גוף, a/an, רבים והווה פשוט",
+  "unlockAfterStage": 2,
+  "lessons": [
+    {
+      "id": "grammar-1",
+      "titleHe": "הפועל to be: am, is, are",
+      "exercises": [
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "I",
+            "after": "a student.",
+            "answer": "am",
+            "options": [
+              "am",
+              "is",
+              "are"
+            ],
+            "hintHe": "בעברית \"אני תלמיד\", באנגלית חייבים פועל: I am"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "She",
+            "after": "my sister.",
+            "answer": "is",
+            "options": [
+              "am",
+              "is",
+              "are"
+            ],
+            "hintHe": "he / she / it → is"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "They",
+            "after": "happy.",
+            "answer": "are",
+            "options": [
+              "am",
+              "is",
+              "are"
+            ],
+            "hintHe": "we / you / they → are"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "We",
+            "after": "friends.",
+            "answer": "are",
+            "options": [
+              "am",
+              "is",
+              "are"
+            ],
+            "hintHe": "אנחנו חברים"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "He",
+            "after": "fourteen.",
+            "answer": "is",
+            "options": [
+              "am",
+              "is",
+              "are"
+            ],
+            "hintHe": "הוא בן ארבע־עשרה"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "You",
+            "after": "my friend.",
+            "answer": "are",
+            "options": [
+              "am",
+              "is",
+              "are"
+            ],
+            "hintHe": "אתה החבר שלי"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "It",
+            "after": "a dog.",
+            "answer": "is",
+            "options": [
+              "am",
+              "is",
+              "are"
+            ],
+            "hintHe": "זה כלב"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "The cats",
+            "after": "black.",
+            "answer": "are",
+            "options": [
+              "am",
+              "is",
+              "are"
+            ],
+            "hintHe": "החתולים שחורים (רבים)"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "כתבו את המילה החסרה",
+            "before": "I",
+            "after": "not tired.",
+            "answer": "am|'m",
+            "hintHe": "אני לא עייף"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "כתבו את המילה החסרה",
+            "before": "My mother",
+            "after": "a teacher.",
+            "answer": "is",
+            "hintHe": "אמא שלי מורה"
+          }
+        }
+      ]
+    },
+    {
+      "id": "grammar-2",
+      "titleHe": "כינויי גוף",
+      "exercises": [
+        {
+          "type": "match-pairs",
+          "payload": {
+            "instructionHe": "חברו כל כינוי גוף לתרגום שלו",
+            "pairs": [
+              {
+                "left": "I",
+                "right": "אני"
+              },
+              {
+                "left": "you",
+                "right": "אתה / את / אתם"
+              },
+              {
+                "left": "he",
+                "right": "הוא"
+              },
+              {
+                "left": "she",
+                "right": "היא"
+              },
+              {
+                "left": "we",
+                "right": "אנחנו"
+              },
+              {
+                "left": "they",
+                "right": "הם / הן"
+              }
+            ],
+            "rightKind": "hebrew"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "Dan is my brother.",
+            "after": "is ten.",
+            "answer": "He",
+            "options": [
+              "He",
+              "She",
+              "It"
+            ],
+            "hintHe": "דן = הוא"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "Maya is my sister.",
+            "after": "is twelve.",
+            "answer": "She",
+            "options": [
+              "She",
+              "He",
+              "They"
+            ],
+            "hintHe": "מאיה = היא"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "The dog is big.",
+            "after": "is black.",
+            "answer": "It",
+            "options": [
+              "It",
+              "He",
+              "We"
+            ],
+            "hintHe": "לחיה או לחפץ אומרים it"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "Dan and I are friends.",
+            "after": "play football.",
+            "answer": "We",
+            "options": [
+              "We",
+              "They",
+              "He"
+            ],
+            "hintHe": "דן ואני = אנחנו"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "Tom and Lea are here.",
+            "after": "are happy.",
+            "answer": "They",
+            "options": [
+              "They",
+              "We",
+              "She"
+            ],
+            "hintHe": "תום ולאה = הם"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "This is my book.",
+            "after": "is red.",
+            "answer": "It",
+            "options": [
+              "It",
+              "She",
+              "They"
+            ],
+            "hintHe": "ספר = it"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "Hello, Sara!",
+            "after": "are my friend.",
+            "answer": "You",
+            "options": [
+              "You",
+              "I",
+              "He"
+            ],
+            "hintHe": "מדברים אליה: you"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "My name is Ben.",
+            "after": "am fourteen.",
+            "answer": "I",
+            "options": [
+              "I",
+              "He",
+              "You"
+            ],
+            "hintHe": "אני = I, תמיד באות גדולה"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "My father and mother are teachers.",
+            "after": "work in a school.",
+            "answer": "They",
+            "options": [
+              "They",
+              "We",
+              "It"
+            ],
+            "hintHe": "אבא ואמא = הם"
+          }
+        }
+      ]
+    },
+    {
+      "id": "grammar-3",
+      "titleHe": "a או an",
+      "exercises": [
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "This is",
+            "after": "apple.",
+            "answer": "an",
+            "options": [
+              "a",
+              "an"
+            ],
+            "hintHe": "לפני תנועה (a, e, i, o, u) אומרים an. בעברית אין מילה כזאת"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "This is",
+            "after": "dog.",
+            "answer": "a",
+            "options": [
+              "a",
+              "an"
+            ],
+            "hintHe": "d היא לא תנועה → a"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "I have",
+            "after": "egg.",
+            "answer": "an",
+            "options": [
+              "a",
+              "an"
+            ],
+            "hintHe": "e היא תנועה → an"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "It is",
+            "after": "book.",
+            "answer": "a",
+            "options": [
+              "a",
+              "an"
+            ]
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "She has",
+            "after": "orange.",
+            "answer": "an",
+            "options": [
+              "a",
+              "an"
+            ]
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "I need",
+            "after": "umbrella.",
+            "answer": "an",
+            "options": [
+              "a",
+              "an"
+            ]
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "He is",
+            "after": "boy.",
+            "answer": "a",
+            "options": [
+              "a",
+              "an"
+            ]
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "This is",
+            "after": "cat.",
+            "answer": "a",
+            "options": [
+              "a",
+              "an"
+            ]
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "It is",
+            "after": "insect.",
+            "answer": "an",
+            "options": [
+              "a",
+              "an"
+            ]
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "My sister is",
+            "after": "teacher.",
+            "answer": "a",
+            "options": [
+              "a",
+              "an"
+            ],
+            "hintHe": "במקצוע אומרים a: she is a teacher"
+          }
+        }
+      ]
+    },
+    {
+      "id": "grammar-4",
+      "titleHe": "רבים",
+      "exercises": [
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "one cat, two",
+            "after": "",
+            "answer": "cats",
+            "options": [
+              "cats",
+              "cat",
+              "cates"
+            ],
+            "hintHe": "רוב המילים: מוסיפים s"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "one dog, three",
+            "after": "",
+            "answer": "dogs",
+            "options": [
+              "dogs",
+              "dog",
+              "doges"
+            ]
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "כתבו את המילה החסרה",
+            "before": "one book, four",
+            "after": "",
+            "answer": "books",
+            "hintHe": "מוסיפים s"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "one box, two",
+            "after": "",
+            "answer": "boxes",
+            "options": [
+              "boxes",
+              "boxs",
+              "box"
+            ],
+            "hintHe": "אחרי x, s, sh, ch מוסיפים es"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "one bus, two",
+            "after": "",
+            "answer": "buses",
+            "options": [
+              "buses",
+              "buss",
+              "bus"
+            ],
+            "hintHe": "אחרי s מוסיפים es"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "כתבו את המילה החסרה",
+            "before": "one apple, five",
+            "after": "",
+            "answer": "apples",
+            "hintHe": "מוסיפים s"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "one baby, two",
+            "after": "",
+            "answer": "babies",
+            "options": [
+              "babies",
+              "babys",
+              "baby"
+            ],
+            "hintHe": "y אחרי עיצור → ies"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "one man, two",
+            "after": "",
+            "answer": "men",
+            "options": [
+              "men",
+              "mans",
+              "mens"
+            ],
+            "hintHe": "יוצא מן הכלל: man → men"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "כתבו את המילה החסרה",
+            "before": "one pen, ten",
+            "after": "",
+            "answer": "pens"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "one fish, two",
+            "after": "",
+            "answer": "fish",
+            "options": [
+              "fish",
+              "fishs",
+              "fishes"
+            ],
+            "hintHe": "fish לא משתנה ברבים"
+          }
+        }
+      ]
+    },
+    {
+      "id": "grammar-5",
+      "titleHe": "הווה פשוט",
+      "exercises": [
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "I",
+            "after": "football.",
+            "answer": "play",
+            "options": [
+              "play",
+              "plays"
+            ],
+            "hintHe": "I / you / we / they → play"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "He",
+            "after": "football.",
+            "answer": "plays",
+            "options": [
+              "plays",
+              "play"
+            ],
+            "hintHe": "he / she / it → מוסיפים s"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "She",
+            "after": "milk.",
+            "answer": "drinks",
+            "options": [
+              "drinks",
+              "drink"
+            ]
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "We",
+            "after": "English.",
+            "answer": "learn",
+            "options": [
+              "learn",
+              "learns"
+            ]
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "My mother",
+            "after": "in a school.",
+            "answer": "works",
+            "options": [
+              "works",
+              "work"
+            ],
+            "hintHe": "my mother = she"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "They",
+            "after": "TV.",
+            "answer": "watch",
+            "options": [
+              "watch",
+              "watches"
+            ]
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "Dan",
+            "after": "to school.",
+            "answer": "goes",
+            "options": [
+              "goes",
+              "go",
+              "gos"
+            ],
+            "hintHe": "go → goes"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "בחרו את המילה החסרה",
+            "before": "I",
+            "after": "pizza.",
+            "answer": "like",
+            "options": [
+              "like",
+              "likes"
+            ]
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "כתבו את המילה החסרה",
+            "before": "She",
+            "after": "books.",
+            "answer": "reads",
+            "hintHe": "read + s"
+          }
+        },
+        {
+          "type": "fill-blank",
+          "payload": {
+            "instructionHe": "כתבו את המילה החסרה",
+            "before": "You",
+            "after": "very well.",
+            "answer": "sing",
+            "hintHe": "you → בלי s"
+          }
+        }
+      ]
+    }
+  ]
+}

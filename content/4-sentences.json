@@ -1,0 +1,433 @@
+{
+  "id": "sentences",
+  "order": 4,
+  "titleHe": "משפטים",
+  "descriptionHe": "משפטים פשוטים: להבין, לסדר ולקרוא",
+  "unlockAfterStage": 2,
+  "lessons": [
+    {
+      "id": "sentences-1",
+      "titleHe": "I am… · אני…",
+      "exercises": [
+        {
+          "type": "order-words",
+          "payload": {
+            "instructionHe": "סדרו את המילים למשפט",
+            "sentence": "I am a boy.",
+            "translationHe": "אני ילד."
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו למשפט ובחרו מה הוא אומר",
+            "speak": "I am happy.",
+            "options": [
+              "אני שמח.",
+              "אני עייף.",
+              "אני רעב."
+            ],
+            "answer": "אני שמח."
+          }
+        },
+        {
+          "type": "order-words",
+          "payload": {
+            "instructionHe": "סדרו את המילים למשפט",
+            "sentence": "I am fourteen.",
+            "translationHe": "אני בן ארבע־עשרה."
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המשפט בקול",
+            "text": "I am a student.",
+            "hintHe": "בעברית אומרים \"אני תלמיד\", באנגלית חייבים am"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו למשפט ובחרו מה הוא אומר",
+            "speak": "I am tired.",
+            "options": [
+              "אני עייף.",
+              "אני שמח.",
+              "אני גבוה."
+            ],
+            "answer": "אני עייף."
+          }
+        },
+        {
+          "type": "order-words",
+          "payload": {
+            "instructionHe": "סדרו את המילים למשפט",
+            "sentence": "I am not sad.",
+            "translationHe": "אני לא עצוב."
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו לשאלה ובחרו את התשובה הנכונה",
+            "speak": "Are you a boy?",
+            "options": [
+              "Yes, I am.",
+              "Yes, I is.",
+              "Yes, I are."
+            ],
+            "answer": "Yes, I am."
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המשפט בקול",
+            "text": "I am happy."
+          }
+        },
+        {
+          "type": "order-words",
+          "payload": {
+            "instructionHe": "סדרו את המילים למשפט",
+            "sentence": "I am in the classroom.",
+            "translationHe": "אני בכיתה."
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו למשפט ובחרו מה הוא אומר",
+            "speak": "I am hungry.",
+            "options": [
+              "אני רעב.",
+              "אני עצוב.",
+              "אני בבית."
+            ],
+            "answer": "אני רעב."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sentences-2",
+      "titleHe": "This is… · זה…",
+      "exercises": [
+        {
+          "type": "order-words",
+          "payload": {
+            "instructionHe": "סדרו את המילים למשפט",
+            "sentence": "This is my mother.",
+            "translationHe": "זאת אמא שלי."
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו למשפט ובחרו מה הוא אומר",
+            "speak": "This is a book.",
+            "options": [
+              "זה ספר.",
+              "זה עט.",
+              "זה תיק."
+            ],
+            "answer": "זה ספר."
+          }
+        },
+        {
+          "type": "order-words",
+          "payload": {
+            "instructionHe": "סדרו את המילים למשפט",
+            "sentence": "This is my bag.",
+            "translationHe": "זה התיק שלי."
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המשפט בקול",
+            "text": "This is my brother.",
+            "hintHe": "th בתחילת this: הלשון בין השיניים"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו למשפט ובחרו מה הוא אומר",
+            "speak": "This is my teacher.",
+            "options": [
+              "זאת המורה שלי.",
+              "זאת אחותי.",
+              "זה החבר שלי."
+            ],
+            "answer": "זאת המורה שלי."
+          }
+        },
+        {
+          "type": "order-words",
+          "payload": {
+            "instructionHe": "סדרו את המילים למשפט",
+            "sentence": "This is a red apple.",
+            "translationHe": "זה תפוח אדום."
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו לשאלה ובחרו את התשובה הנכונה",
+            "speak": "What is this? It is a cat.",
+            "options": [
+              "🐱",
+              "🐶",
+              "🐟"
+            ],
+            "answer": "🐱"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המשפט בקול",
+            "text": "This is a big dog."
+          }
+        },
+        {
+          "type": "order-words",
+          "payload": {
+            "instructionHe": "סדרו את המילים למשפט",
+            "sentence": "That is my school.",
+            "translationHe": "זה בית הספר שלי."
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו למשפט ובחרו מה הוא אומר",
+            "speak": "This is my father.",
+            "options": [
+              "זה אבא שלי.",
+              "זאת אמא שלי.",
+              "זה הכלב שלי."
+            ],
+            "answer": "זה אבא שלי."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sentences-3",
+      "titleHe": "I like… · אני אוהב…",
+      "exercises": [
+        {
+          "type": "order-words",
+          "payload": {
+            "instructionHe": "סדרו את המילים למשפט",
+            "sentence": "I like pizza.",
+            "translationHe": "אני אוהב פיצה."
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו למשפט ובחרו מה הוא אומר",
+            "speak": "I like my school.",
+            "options": [
+              "אני אוהב את בית הספר שלי.",
+              "אני לא אוהב חלב.",
+              "אני אוהב פיצה."
+            ],
+            "answer": "אני אוהב את בית הספר שלי."
+          }
+        },
+        {
+          "type": "order-words",
+          "payload": {
+            "instructionHe": "סדרו את המילים למשפט",
+            "sentence": "I do not like milk.",
+            "translationHe": "אני לא אוהב חלב."
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המשפט בקול",
+            "text": "I like football."
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו לשאלה ובחרו את התשובה הנכונה",
+            "speak": "Do you like apples?",
+            "options": [
+              "Yes, I do.",
+              "Yes, I am.",
+              "Yes, I like."
+            ],
+            "answer": "Yes, I do."
+          }
+        },
+        {
+          "type": "order-words",
+          "payload": {
+            "instructionHe": "סדרו את המילים למשפט",
+            "sentence": "My sister likes cats.",
+            "translationHe": "אחותי אוהבת חתולים."
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו למשפט ובחרו מה הוא אומר",
+            "speak": "We like music.",
+            "options": [
+              "אנחנו אוהבים מוזיקה.",
+              "הם אוהבים ספורט.",
+              "אני אוהב מוזיקה."
+            ],
+            "answer": "אנחנו אוהבים מוזיקה."
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המשפט בקול",
+            "text": "I do not like milk."
+          }
+        },
+        {
+          "type": "order-words",
+          "payload": {
+            "instructionHe": "סדרו את המילים למשפט",
+            "sentence": "Do you like English?",
+            "translationHe": "אתה אוהב אנגלית?"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו לשאלה ובחרו את התשובה הנכונה",
+            "speak": "What color is the sun?",
+            "options": [
+              "yellow",
+              "blue",
+              "green"
+            ],
+            "answer": "yellow"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sentences-4",
+      "titleHe": "שאלות ותשובות",
+      "exercises": [
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו לשאלה ובחרו את התשובה הנכונה",
+            "speak": "What is your name?",
+            "options": [
+              "My name is Dan.",
+              "I am fine.",
+              "I am ten."
+            ],
+            "answer": "My name is Dan."
+          }
+        },
+        {
+          "type": "order-words",
+          "payload": {
+            "instructionHe": "סדרו את המילים למשפט",
+            "sentence": "My name is Dan.",
+            "translationHe": "קוראים לי דן."
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו לשאלה ובחרו את התשובה הנכונה",
+            "speak": "How old are you?",
+            "options": [
+              "I am fourteen.",
+              "My name is Dan.",
+              "I like pizza."
+            ],
+            "answer": "I am fourteen."
+          }
+        },
+        {
+          "type": "order-words",
+          "payload": {
+            "instructionHe": "סדרו את המילים למשפט",
+            "sentence": "How are you?",
+            "translationHe": "מה שלומך?"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו לשאלה ובחרו את התשובה הנכונה",
+            "speak": "How are you?",
+            "options": [
+              "I am fine, thank you.",
+              "I am fourteen.",
+              "It is a book."
+            ],
+            "answer": "I am fine, thank you."
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המשפט בקול",
+            "text": "What is your name?",
+            "hintHe": "What מתחיל בצליל w: שפתיים עגולות"
+          }
+        },
+        {
+          "type": "order-words",
+          "payload": {
+            "instructionHe": "סדרו את המילים למשפט",
+            "sentence": "Where is the book?",
+            "translationHe": "איפה הספר?"
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו למשפט ובחרו מה הוא אומר",
+            "speak": "The book is on the table.",
+            "options": [
+              "הספר על השולחן.",
+              "הספר בתיק.",
+              "העט על השולחן."
+            ],
+            "answer": "הספר על השולחן."
+          }
+        },
+        {
+          "type": "listen-and-choose",
+          "payload": {
+            "instructionHe": "הקשיבו לשאלה ובחרו את התשובה הנכונה",
+            "speak": "Where is the cat? The cat is in the box.",
+            "options": [
+              "📦",
+              "🪑",
+              "🛏️"
+            ],
+            "answer": "📦"
+          }
+        },
+        {
+          "type": "read-aloud",
+          "payload": {
+            "instructionHe": "קראו את המשפט בקול",
+            "text": "How old are you?"
+          }
+        }
+      ]
+    }
+  ]
+}
